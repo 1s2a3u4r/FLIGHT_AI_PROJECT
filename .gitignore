@@ -1,0 +1,66 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment files (keep secrets safe)
+.env
+*.env
+
+# Virtual environments
+venv/
+.venv/
+ENV/
+env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# VSCode settings
+.vscode/
+
+# PyCharm settings
+.idea/
+
+# macOS and Windows files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Local environment variables
+.env
+.env.*
+
+# Python packaging / build
+*.egg
+*.egg-info/
+dist/
+build/
+pip-wheel-metadata/
+
+# Coverage reports
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Pylint, mypy, Pyre
+.mypy_cache/
+.dmypy.json
+.pyre/
+
+# Streamlit cache
+.streamlit/
+
+# ML artifacts (optional — remove if you want to keep models in git)
+*.pkl
+*.joblib
+models/
